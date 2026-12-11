@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/7035-Games/.github/main/assets/7035-games-logo.svg" alt="7035 Games logo" width="180" />
+  <img src="https://raw.githubusercontent.com/7035-Games/.github/main/assets/7035-games-readme-banner.svg" alt="7035 Games" width="100%" />
 </p>
 
 # 🎮 7035 Games
