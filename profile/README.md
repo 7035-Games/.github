@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/7035-Games/.github/main/assets/7035-games-logo.svg" alt="7035 Games logo" width="180" />
+</p>
+
 # 🎮 7035 Games
 
 안녕하세요! 7035 Games입니다.
