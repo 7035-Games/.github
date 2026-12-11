@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" width="800" height="900">
+  <rect width="800" height="900" fill="#faf8f3"/>
+  <!-- Flat pixel-game details; independent of numeral geometry. -->
+  <g shape-rendering="crispEdges">
+    <!-- 8-bit four-point sparkle -->
+    <path fill="#ffd16a" d="M245 157h12v12h12v12h12v12h-12v12h-12v12h-12v-12h-12v-12h-12v-12h12v-12h12z"/>
+    <path fill="#38265f" d="M245 157h12v12h-12z M221 181h12v12h-12z M269 181h12v12h-12z M245 205h12v12h-12z"/>
+    <rect x="198" y="232" width="12" height="12" fill="#b59be6"/>
+    <rect x="174" y="220" width="12" height="12" fill="#38265f"/>
+    <rect x="295" y="137" width="12" height="12" fill="#b59be6"/>
+    <!-- Small checkpoint landscape, in the lower-right negative space -->
+    <path fill="#b59be6" d="M476 604h24v-12h24v-12h24v-24h24v-12h36v12h24v12h24v12h24v24z"/>
+    <path fill="#38265f" d="M476 604h204v12H476z M584 508h12v36h-12z M596 508h36v12h-12v12h-24z"/>
+    <path fill="#ffd16a" d="M596 508h24v12h-24z"/>
+    <rect x="656" y="504" width="12" height="12" fill="#ffd16a"/>
+    <rect x="680" y="480" width="12" height="12" fill="#b59be6"/>
+  </g>
+  <g transform="translate(130 130) scale(108)">
+    <g fill="#ffd16a">
+      <path d="M1 3H2V4H1Z"/>
+      <path d="M4 1H5V2H4Z"/>
+    </g>
+    <path fill="#b59be6" d="M3 2H4V3H3Z"/>
+    <g fill="none" stroke="#38265f" stroke-width=".19" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 3H2V5"/>
+      <path d="M1 2H3V4H1Z"/>
+      <path d="M2 1H4V3H2 M2 2H4"/>
+      <path d="M5 0H3V1H5V2H3"/>
+    </g>
+  </g>
+  <!-- Pixel wordmark, outlined as vector paths; no external fonts. -->
+  <g aria-label="7035-games" fill="#38265f" transform="translate(134.5 752) scale(9)" shape-rendering="crispEdges">
+    <title>7035-games</title>
+    <path d="M0 0h1v1h-1z M1 0h1v1h-1z M2 0h1v1h-1z M3 0h1v1h-1z M4 0h1v1h-1z M4 1h1v1h-1z M3 2h1v1h-1z M2 3h1v1h-1z M1 4h1v1h-1z M1 5h1v1h-1z M1 6h1v1h-1z M7 0h1v1h-1z M8 0h1v1h-1z M9 0h1v1h-1z M6 1h1v1h-1z M7 1h1v1h-1z M9 1h1v1h-1z M10 1h1v1h-1z M6 2h1v1h-1z M10 2h1v1h-1z M6 3h1v1h-1z M10 3h1v1h-1z M6 4h1v1h-1z M10 4h1v1h-1z M6 5h1v1h-1z M7 5h1v1h-1z M9 5h1v1h-1z M10 5h1v1h-1z M7 6h1v1h-1z M8 6h1v1h-1z M9 6h1v1h-1z M12 0h1v1h-1z M13 0h1v1h-1z M14 0h1v1h-1z M15 0h1v1h-1z M16 1h1v1h-1z M16 2h1v1h-1z M13 3h1v1h-1z M14 3h1v1h-1z M15 3h1v1h-1z M16 4h1v1h-1z M16 5h1v1h-1z M12 6h1v1h-1z M13 6h1v1h-1z M14 6h1v1h-1z M15 6h1v1h-1z M18 0h1v1h-1z M19 0h1v1h-1z M20 0h1v1h-1z M21 0h1v1h-1z M22 0h1v1h-1z M18 1h1v1h-1z M18 2h1v1h-1z M18 3h1v1h-1z M19 3h1v1h-1z M20 3h1v1h-1z M21 3h1v1h-1z M22 4h1v1h-1z M22 5h1v1h-1z M18 6h1v1h-1z M19 6h1v1h-1z M20 6h1v1h-1z M21 6h1v1h-1z M24 3h1v1h-1z M25 3h1v1h-1z M26 3h1v1h-1z M27 3h1v1h-1z M28 3h1v1h-1z M31 2h1v1h-1z M32 2h1v1h-1z M33 2h1v1h-1z M34 2h1v1h-1z M30 3h1v1h-1z M34 3h1v1h-1z M30 4h1v1h-1z M34 4h1v1h-1z M30 5h1v1h-1z M34 5h1v1h-1z M31 6h1v1h-1z M32 6h1v1h-1z M33 6h1v1h-1z M34 6h1v1h-1z M34 7h1v1h-1z M30 8h1v1h-1z M31 8h1v1h-1z M32 8h1v1h-1z M33 8h1v1h-1z M37 2h1v1h-1z M38 2h1v1h-1z M39 2h1v1h-1z M40 3h1v1h-1z M37 4h1v1h-1z M38 4h1v1h-1z M39 4h1v1h-1z M40 4h1v1h-1z M36 5h1v1h-1z M40 5h1v1h-1z M37 6h1v1h-1z M38 6h1v1h-1z M39 6h1v1h-1z M40 6h1v1h-1z M42 2h1v1h-1z M43 2h1v1h-1z M45 2h1v1h-1z M42 3h1v1h-1z M44 3h1v1h-1z M46 3h1v1h-1z M42 4h1v1h-1z M44 4h1v1h-1z M46 4h1v1h-1z M42 5h1v1h-1z M44 5h1v1h-1z M46 5h1v1h-1z M42 6h1v1h-1z M44 6h1v1h-1z M46 6h1v1h-1z M49 2h1v1h-1z M50 2h1v1h-1z M51 2h1v1h-1z M48 3h1v1h-1z M52 3h1v1h-1z M48 4h1v1h-1z M49 4h1v1h-1z M50 4h1v1h-1z M51 4h1v1h-1z M52 4h1v1h-1z M48 5h1v1h-1z M49 6h1v1h-1z M50 6h1v1h-1z M51 6h1v1h-1z M52 6h1v1h-1z M55 2h1v1h-1z M56 2h1v1h-1z M57 2h1v1h-1z M58 2h1v1h-1z M54 3h1v1h-1z M55 4h1v1h-1z M56 4h1v1h-1z M57 4h1v1h-1z M58 5h1v1h-1z M54 6h1v1h-1z M55 6h1v1h-1z M56 6h1v1h-1z M57 6h1v1h-1z"/>
+  </g>
+</svg>
