@@ -10,4 +10,6 @@
 
 다양한 아이디어를 바탕으로 재미있는 게임을 만들고 있습니다.
 
+We are an indie game development team that loves exploring new ideas and creating games together.
+
 *We love games. We make games.*
